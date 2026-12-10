@@ -19,7 +19,7 @@ permissions: {}
 
 jobs:
   publish-overleaf:
-    uses: JorisJonkers-dev/github-workflows/.github/workflows/container-publish.yml@44af6285162c11ae9e9ed0cba70ad1507886b347 # v0.51.2
+    uses: JorisJonkers-dev/github-workflows/.github/workflows/container-publish.yml@v1
     with:
       require-package-proxy: true
       image-name: overleaf
@@ -32,7 +32,7 @@ jobs:
       PACKAGES_PROXY_TOKEN: ${{ secrets.PACKAGES_PROXY_TOKEN }}
 
   publish-redis:
-    uses: JorisJonkers-dev/github-workflows/.github/workflows/container-publish.yml@44af6285162c11ae9e9ed0cba70ad1507886b347 # v0.51.2
+    uses: JorisJonkers-dev/github-workflows/.github/workflows/container-publish.yml@v1
     with:
       require-package-proxy: true
       image-name: overleaf-redis
@@ -71,7 +71,7 @@ jobs:
       # The shared step also reads back the software version each image ships.
       - name: lock-images
         id: lock
-        uses: JorisJonkers-dev/github-workflows/actions/resolve-image-lock@44af6285162c11ae9e9ed0cba70ad1507886b347 # v0.51.2
+        uses: JorisJonkers-dev/github-workflows/actions/resolve-image-lock@v1
         with:
           name: overleaf
           images: |
@@ -85,7 +85,7 @@ jobs:
       contents: read
       packages: write
       id-token: write
-    uses: JorisJonkers-dev/github-workflows/.github/workflows/publish-fragment.yml@44af6285162c11ae9e9ed0cba70ad1507886b347 # v0.51.2
+    uses: JorisJonkers-dev/github-workflows/.github/workflows/publish-fragment.yml@v1
     with:
       require-package-proxy: true
       project-file: deploy/overleaf.project.yml
