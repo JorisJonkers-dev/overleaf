@@ -1,4 +1,4 @@
-FROM sharelatex/sharelatex:6.3.4@sha256:8fe42ff1991cb0cd5a3750171d2c568f78cd8c75f60eba1279e5ddf6fd427271
+FROM sharelatex/sharelatex:6.4.1@sha256:6d8c7bbf930f3f35ad49011cb6da380b6535a0e8f13aad22f0328c4d13d3bd5a
 
 # The upstream image ships TeX Live's basic scheme, which lacks float, IEEEtran, biblatex and
 # most documents' packages. Install the full scheme from the image's own TeX Live year: tlnet
